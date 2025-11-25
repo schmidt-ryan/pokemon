@@ -1,0 +1,11 @@
+
+*  { box-sizing: border-box; font-family: 'Roboto', sans-serif; }
+
+html  { background-color: #232323; }
+body  { margin: 0px; padding: 0px; min-height: 700px; }
+
+
+#pages  { min-height: 100%; background-image: radial-gradient(ellipse at top left, #0d4399, transparent), radial-gradient(ellipse at bottom left, #2cc2fd, transparent), radial-gradient(ellipse at bottom right, #c1cae9, transparent); padding: 0px; margin: 0px; }
+#logo  { margin: 0px auto 0px 5%; display: block; width: 250px; height: auto; padding-top: 15px; padding-bottom: 10px; }
+#footer  { display: block; width: 100%; padding: 15px 5%; background-color: #232323; }
+#footer p  { color: #ffffff; text-align: center; display: block; margin: 0px; padding: 10px 0px; }
